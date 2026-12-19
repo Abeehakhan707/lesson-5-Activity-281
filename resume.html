@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ full_name }} | Resume</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body class="resume-page">
+
+    <div class="resume-container">
+
+        <header class="resume-header">
+            <h1>{{ full_name }}</h1>
+            <p>PROFESSIONAL RESUME</p>
+        </header>
+
+        <section class="resume-section">
+            <h2>Contact Information</h2>
+            <div class="resume-details">
+                <p><strong>Phone:</strong> {{ phone }}</p>
+                <p><strong>Email:</strong> {{ email }}</p>
+                <p><strong>Address:</strong> {{ address }}</p>
+            </div>
+        </section>
+
+        <section class="resume-section">
+            <h2>Personal Information</h2>
+            <div class="resume-details">
+                <p><strong>Date of Birth:</strong> {{ dob }}</p>
+                <p><strong>Father's Name:</strong> {{ father_name }}</p>
+                <p><strong>Mother's Name:</strong> {{ mother_name }}</p>
+            </div>
+        </section>
+
+        <section class="resume-section">
+            <h2>Educational Qualifications</h2>
+            <p>{{ education }}</p>
+        </section>
+
+        <section class="resume-section">
+            <h2>Independent Courses & Certifications</h2>
+            <p>{{ courses if courses else 'Not provided' }}</p>
+        </section>
+
+        <section class="resume-section">
+            <h2>Hobbies & Interests</h2>
+            <p>{{ hobbies }}</p>
+        </section>
+
+        <section class="resume-section">
+            <h2>Declaration</h2>
+            <p>
+                I hereby declare that the information provided above
+                is true and correct to the best of my knowledge.
+            </p>
+        </section>
+
+        <footer class="resume-footer">
+            <p>Signature: ____________________</p>
+        </footer>
+
+        <button onclick="window.print()" class="print-button">
+            Print Resume
+        </button>
+
+    </div>
+
+</body>
+</html>

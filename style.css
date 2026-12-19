@@ -1,0 +1,227 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #e8eee8, #dce7e2, #f4eee7);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.form-container {
+    background: #ffffff;
+    width: 100%;
+    max-width: 550px;
+    padding: 45px;
+    border-radius: 18px;
+    box-shadow: 0 15px 45px rgba(40, 65, 55, 0.12);
+}
+
+.form-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.form-header h1 {
+    color: #344f45;
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.form-header p {
+    color: #89938e;
+    font-size: 14px;
+}
+
+.input-group {
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+    color: #344f45;
+    font-weight: 500;
+    font-size: 14px;
+    margin-bottom: 9px;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #dce4df;
+    border-radius: 9px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+    background: #fafcfb;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #729687;
+    box-shadow: 0 0 0 3px rgba(114, 150, 135, 0.12);
+}
+
+.input-group textarea {
+    resize: vertical;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 9px;
+    background: #496e5c;
+    color: white;
+    font-family: inherit;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #345343;
+    transform: translateY(-2px);
+}
+
+.form-footer {
+    text-align: center;
+    color: #a0aaa4;
+    font-size: 11px;
+    margin-top: 25px;
+}
+
+@media (max-width: 500px) {
+    .form-container {
+        padding: 28px 22px;
+    }
+
+    .form-header h1 {
+        font-size: 23px;
+    }
+}
+
+
+.resume-page {
+    background: #e9eeeb;
+    display: block;
+    padding: 40px 15px;
+}
+
+.resume-container {
+    max-width: 850px;
+    margin: auto;
+    background: #ffffff;
+    padding: 55px 65px;
+    border-radius: 5px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+}
+
+.resume-header {
+    text-align: center;
+    border-bottom: 3px solid #496e5c;
+    padding-bottom: 25px;
+    margin-bottom: 35px;
+}
+
+.resume-header h1 {
+    color: #344f45;
+    font-size: 30px;
+    letter-spacing: 3px;
+}
+
+.resume-header p {
+    color: #89938e;
+    font-size: 12px;
+    letter-spacing: 4px;
+    margin-top: 10px;
+}
+
+.resume-section {
+    margin-bottom: 30px;
+}
+
+.resume-section h2 {
+    color: #496e5c;
+    font-size: 17px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 1px solid #dce4df;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+.resume-section p {
+    color: #555f59;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.resume-details p {
+    margin-bottom: 10px;
+}
+
+.resume-details strong {
+    color: #344f45;
+    display: inline-block;
+    min-width: 155px;
+}
+
+.resume-footer {
+    margin-top: 45px;
+    text-align: right;
+    color: #344f45;
+    font-size: 13px;
+}
+
+.print-button {
+    margin-top: 35px;
+    max-width: 200px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+@media print {
+    body.resume-page {
+        background: white;
+        padding: 0;
+    }
+
+    .resume-container {
+        box-shadow: none;
+        border-radius: 0;
+        padding: 30px;
+    }
+
+    .print-button {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .resume-container {
+        padding: 30px 22px;
+    }
+
+    .resume-header h1 {
+        font-size: 23px;
+    }
+
+    .resume-details strong {
+        min-width: auto;
+        display: block;
+    }
+}
